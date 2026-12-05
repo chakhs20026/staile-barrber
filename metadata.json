@@ -1,0 +1,8 @@
+{
+  "name": "صالون الأناقة للحلاقة",
+  "description": "حجز مواعيد الحلاقة للزبائن وإدارة المواعيد والمالية والديون والسلع للحلاق",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
